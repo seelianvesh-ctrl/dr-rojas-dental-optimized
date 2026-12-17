@@ -132,7 +132,7 @@ export const Navbar: React.FC = () => {
           </a>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-7">
+          <div className="hidden xl:flex items-center gap-5">
             {navLinks.map((link) => (
               <a
                 key={link.name}
@@ -148,7 +148,7 @@ export const Navbar: React.FC = () => {
           </div>
 
           {/* Right Header CTAs */}
-          <div className="hidden sm:flex items-center gap-3">
+          <div className="hidden md:flex items-center gap-3">
             <a
               href={`tel:${CLINIC_INFO.phone1Raw}`}
               className={`flex items-center gap-2 text-xs font-accent font-semibold py-2 px-3 rounded-xl border transition-colors ${
@@ -177,10 +177,12 @@ export const Navbar: React.FC = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className={`lg:hidden p-2 rounded-xl transition-colors ${
+            className={`xl:hidden p-2 rounded-xl transition-colors ${
               isScrolled ? 'text-stone-800 hover:bg-stone-100' : 'text-white hover:bg-cyan-900/50'
             }`}
             aria-label="Toggle Navigation Menu"
+            aria-expanded={mobileMenuOpen}
+            aria-controls="mobile-navigation"
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -190,7 +192,7 @@ export const Navbar: React.FC = () => {
 
       {/* Mobile Dropdown Menu */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-[#141B45] text-white border-b border-cyan-800 px-6 py-6 space-y-4 shadow-2xl animate-fadeIn">
+        <div id="mobile-navigation" className="xl:hidden bg-[#141B45] text-white border-b border-cyan-800 px-6 py-6 space-y-4 shadow-2xl animate-fadeIn">
           <div className="flex flex-col space-y-3">
             {navLinks.map((link) => (
               <a

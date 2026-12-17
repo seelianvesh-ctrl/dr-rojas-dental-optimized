@@ -77,7 +77,7 @@ export const Hero: React.FC = () => {
                 <span>KURMANNAPALEM & GAJUWAKA'S TRUSTED DENTAL CLINIC</span>
               </div>
               
-              <div className="inline-flex items-center gap-1.5 bg-rose-500/20 text-rose-300 border border-rose-400/30 px-3 py-1 rounded-full text-xs font-accent font-medium">
+              <div className="hero-emergency inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-accent font-medium">
                 <AlertCircle className="w-3.5 h-3.5 text-rose-400" />
                 <span>Same-Day Emergency Toothache Care</span>
               </div>
@@ -143,13 +143,13 @@ export const Hero: React.FC = () => {
           </div>
 
           {/* Right Asymmetric Rotated Image Frame */}
-          <div className="lg:col-span-5 relative mt-6 lg:mt-0">
+          <div className="hero-portrait lg:col-span-5 relative mt-6 lg:mt-0">
             
             {/* Background Decorative Gold Ring */}
             <div className="absolute -inset-4 rounded-3xl bg-gradient-to-tr from-amber-500/30 to-cyan-500/30 blur-lg transform rotate-2 pointer-events-none" />
 
             {/* Main Image Box */}
-            <div className="relative rounded-3xl overflow-hidden border-2 border-cyan-400/30 shadow-2xl transform -rotate-1 hover:rotate-0 transition-transform duration-500 bg-[#141B45]">
+            <div className="hero-photo relative overflow-hidden">
               <img
                 src={drRojaImg}
                 alt="Dr. Yenneti Roja BDS - Lead Dental Surgeon in Kurmannapalem Visakhapatnam"
@@ -161,10 +161,12 @@ export const Hero: React.FC = () => {
               />
               
               {/* Image Gradient Dark Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#141B45] via-transparent to-transparent opacity-80" />
+              <div className="hero-photo-overlay" />
+
+            </div>
 
               {/* Doctor Details Overlay Banner inside Image */}
-              <div className="absolute bottom-4 left-4 right-4 p-4 rounded-2xl glass-card text-stone-900 border border-white/60 shadow-lg">
+              <div className="hero-doctor-card p-4 rounded-2xl glass-card text-stone-900 border border-white/60">
                 <div className="flex items-center justify-between gap-3">
                   <div>
                     <h3 className="font-serif font-bold text-lg text-[#141B45]">Dr. Yenneti Roja</h3>
@@ -184,7 +186,6 @@ export const Hero: React.FC = () => {
                   )}
                 </div>
               </div>
-            </div>
 
             {/* Floating Google Rating Pill Badge */}
             <div className="absolute -top-5 -left-4 sm:-left-6 bg-stone-900 text-white p-3 sm:p-4 rounded-2xl shadow-2xl border border-amber-400/40 flex items-center gap-3 backdrop-blur-md z-20 transform hover:scale-105 transition-transform">
