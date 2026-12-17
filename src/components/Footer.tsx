@@ -7,7 +7,7 @@ export const Footer: React.FC = () => {
   const whatsappMsg = encodeURIComponent("Hi Dr. Roja, I would like to book a dental consultation at your clinic.");
 
   return (
-    <footer className="bg-[#0C4A6E] text-white relative overflow-hidden pt-12 pb-8 border-t border-cyan-900">
+    <footer className="bg-[#141B45] text-white relative overflow-hidden pt-12 pb-8 border-t border-cyan-900">
       
       {/* Background Decorative Tooth SVG Watermark */}
       <div className="absolute -bottom-10 -right-10 opacity-5 pointer-events-none">

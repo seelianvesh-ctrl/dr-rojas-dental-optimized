@@ -17,7 +17,7 @@ export const Testimonials: React.FC = () => {
   const currentReview = REVIEWS[currentIndex];
 
   return (
-    <section id="reviews" className="py-12 sm:py-16 lg:py-20 bg-[#F5F5F4] relative overflow-hidden scroll-mt-20">
+    <section id="reviews" className="py-12 sm:py-16 lg:py-20 bg-[#F5F3EC] relative overflow-hidden scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
@@ -26,7 +26,7 @@ export const Testimonials: React.FC = () => {
             <Star className="w-4 h-4 fill-amber-500 text-amber-500" />
             <span>5.0 PERFECT GOOGLE RATING</span>
           </div>
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0C4A6E]">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#141B45]">
             What Our Patients Say
           </h2>
           <p className="text-stone-600 text-base sm:text-lg font-sans">
@@ -60,7 +60,7 @@ export const Testimonials: React.FC = () => {
               </div>
 
               {/* Treatment Pill */}
-              <div className="inline-block bg-[#0C4A6E]/10 text-[#0C4A6E] px-3.5 py-1 rounded-xl text-xs font-accent font-bold uppercase tracking-wider">
+              <div className="inline-block bg-[#141B45]/10 text-[#141B45] px-3.5 py-1 rounded-xl text-xs font-accent font-bold uppercase tracking-wider">
                 Procedure: {currentReview.treatment}
               </div>
 
@@ -72,7 +72,7 @@ export const Testimonials: React.FC = () => {
               {/* Author & Location */}
               <div className="pt-4 border-t border-stone-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
                 <div>
-                  <h4 className="font-serif font-bold text-lg text-[#0C4A6E]">{currentReview.author}</h4>
+                  <h4 className="font-serif font-bold text-lg text-[#141B45]">{currentReview.author}</h4>
                   <p className="text-xs sm:text-sm text-stone-500 font-sans">{currentReview.location} • {currentReview.date}</p>
                 </div>
 
@@ -80,7 +80,7 @@ export const Testimonials: React.FC = () => {
                   href={CLINIC_INFO.googleMapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-xs font-accent font-semibold text-[#0891B2] hover:text-[#0C4A6E]"
+                  className="inline-flex items-center gap-1 text-xs font-accent font-semibold text-[#16809F] hover:text-[#141B45]"
                   onClick={() => trackDirectionsClick()}
                 >
                   <span>View on Google Maps</span>
@@ -96,7 +96,7 @@ export const Testimonials: React.FC = () => {
             <button
               onClick={prevSlide}
               aria-label="Previous Review"
-              className="p-3 rounded-full bg-white hover:bg-stone-100 text-[#0C4A6E] shadow-md border border-stone-200 transition-all hover:scale-105 active:scale-95"
+              className="p-3 rounded-full bg-white hover:bg-stone-100 text-[#141B45] shadow-md border border-stone-200 transition-all hover:scale-105 active:scale-95"
             >
               <ChevronLeft className="w-6 h-6" />
             </button>
@@ -106,7 +106,7 @@ export const Testimonials: React.FC = () => {
             <button
               onClick={nextSlide}
               aria-label="Next Review"
-              className="p-3 rounded-full bg-white hover:bg-stone-100 text-[#0C4A6E] shadow-md border border-stone-200 transition-all hover:scale-105 active:scale-95"
+              className="p-3 rounded-full bg-white hover:bg-stone-100 text-[#141B45] shadow-md border border-stone-200 transition-all hover:scale-105 active:scale-95"
             >
               <ChevronRight className="w-6 h-6" />
             </button>

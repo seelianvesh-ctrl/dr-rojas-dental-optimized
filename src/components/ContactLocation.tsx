@@ -7,16 +7,16 @@ export const ContactLocation: React.FC = () => {
   const whatsappMsg = encodeURIComponent("Hi Dr. Roja, I would like to book a dental consultation at your clinic.");
 
   return (
-    <section id="contact" className="py-12 sm:py-16 lg:py-20 bg-[#FAFAF9] relative scroll-mt-20">
+    <section id="contact" className="py-12 sm:py-16 lg:py-20 bg-[#F5F3EC] relative scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-10">
-          <div className="inline-flex items-center gap-2 text-[#0891B2] font-accent font-semibold text-xs sm:text-sm tracking-widest uppercase bg-cyan-50 px-4 py-1.5 rounded-full border border-cyan-200">
-            <MapPin className="w-4 h-4 text-[#0891B2]" />
+          <div className="inline-flex items-center gap-2 text-[#16809F] font-accent font-semibold text-xs sm:text-sm tracking-widest uppercase bg-cyan-50 px-4 py-1.5 rounded-full border border-cyan-200">
+            <MapPin className="w-4 h-4 text-[#16809F]" />
             <span>LOCATION & ACCESS</span>
           </div>
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0C4A6E]">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#141B45]">
             Visit Our Clinic
           </h2>
           <p className="text-stone-600 text-base sm:text-lg font-sans">
@@ -32,8 +32,8 @@ export const ContactLocation: React.FC = () => {
             
             {/* Address Block */}
             <div className="space-y-3">
-              <h3 className="font-serif font-bold text-xl text-[#0C4A6E] flex items-center gap-2">
-                <MapPin className="w-5 h-5 text-[#0891B2]" />
+              <h3 className="font-serif font-bold text-xl text-[#141B45] flex items-center gap-2">
+                <MapPin className="w-5 h-5 text-[#16809F]" />
                 <span>Clinic Address</span>
               </h3>
               <p className="text-stone-700 text-sm sm:text-base leading-relaxed font-sans">
@@ -56,18 +56,18 @@ export const ContactLocation: React.FC = () => {
 
             {/* Phone Numbers & WhatsApp */}
             <div className="space-y-3 pt-4 border-t border-stone-200">
-              <h3 className="font-serif font-bold text-lg text-[#0C4A6E] flex items-center gap-2">
-                <Phone className="w-5 h-5 text-[#0891B2]" />
+              <h3 className="font-serif font-bold text-lg text-[#141B45] flex items-center gap-2">
+                <Phone className="w-5 h-5 text-[#16809F]" />
                 <span>Appointments & Inquiries</span>
               </h3>
               <div className="flex flex-col gap-2 font-accent font-semibold text-sm">
                 <a 
                   href={`tel:${CLINIC_INFO.phone1Raw}`}
-                  className="flex items-center justify-between p-3 rounded-xl bg-cyan-50 hover:bg-cyan-100 text-[#0C4A6E] border border-cyan-200 transition-colors"
+                  className="flex items-center justify-between p-3 rounded-xl bg-cyan-50 hover:bg-cyan-100 text-[#141B45] border border-cyan-200 transition-colors"
                   onClick={() => trackCallClick('contact-section')}
                 >
                   <span>Phone Call: {CLINIC_INFO.phone1}</span>
-                  <span className="text-xs bg-[#0C4A6E] text-white px-2.5 py-0.5 rounded-md">Call Now</span>
+                  <span className="text-xs bg-[#141B45] text-white px-2.5 py-0.5 rounded-md">Call Now</span>
                 </a>
 
                 <a 
@@ -88,8 +88,8 @@ export const ContactLocation: React.FC = () => {
 
             {/* Timings Table */}
             <div className="space-y-3 pt-4 border-t border-stone-200">
-              <h3 className="font-serif font-bold text-lg text-[#0C4A6E] flex items-center gap-2">
-                <Clock className="w-5 h-5 text-[#0891B2]" />
+              <h3 className="font-serif font-bold text-lg text-[#141B45] flex items-center gap-2">
+                <Clock className="w-5 h-5 text-[#16809F]" />
                 <span>Consultation Timings</span>
               </h3>
               <div className="rounded-2xl overflow-hidden border border-stone-200 text-xs sm:text-sm">
@@ -108,8 +108,8 @@ export const ContactLocation: React.FC = () => {
 
             {/* Payment & Insurance Methods */}
             <div className="space-y-3 pt-4 border-t border-stone-200">
-              <h3 className="font-serif font-bold text-lg text-[#0C4A6E] flex items-center gap-2">
-                <CreditCard className="w-5 h-5 text-[#0891B2]" />
+              <h3 className="font-serif font-bold text-lg text-[#141B45] flex items-center gap-2">
+                <CreditCard className="w-5 h-5 text-[#16809F]" />
                 <span>Accepted Payment Modes</span>
               </h3>
               <div className="flex flex-wrap gap-2 text-xs font-accent">
@@ -127,7 +127,7 @@ export const ContactLocation: React.FC = () => {
               href={CLINIC_INFO.googleMapsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full inline-flex items-center justify-center gap-2 bg-[#0C4A6E] hover:bg-[#0891B2] text-white font-accent font-bold py-3.5 px-6 rounded-2xl shadow-md transition-colors"
+              className="w-full inline-flex items-center justify-center gap-2 bg-[#141B45] hover:bg-[#16809F] text-white font-accent font-bold py-3.5 px-6 rounded-2xl shadow-md transition-colors"
               onClick={() => trackDirectionsClick()}
             >
               <Navigation className="w-4 h-4 text-amber-400" />

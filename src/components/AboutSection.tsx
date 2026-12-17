@@ -5,10 +5,10 @@ import drRojaImg from '../assets/dr-roja.webp';
 
 export const AboutSection: React.FC = () => {
   return (
-    <section id="about" className="py-12 sm:py-16 lg:py-20 bg-[#FAFAF9] relative overflow-hidden scroll-mt-20">
+    <section id="about" className="py-12 sm:py-16 lg:py-20 bg-[#F5F3EC] relative overflow-hidden scroll-mt-20">
       
       {/* Decorative SVG Tooth Watermark in background */}
-      <div className="absolute top-10 right-5 opacity-5 pointer-events-none text-[#0C4A6E]">
+      <div className="absolute top-10 right-5 opacity-5 pointer-events-none text-[#141B45]">
         <svg className="w-96 h-96" viewBox="0 0 24 24" fill="currentColor">
           <path d="M12 2C8 2 6 4 6 8C6 11 7.5 13 8 16C8.5 19 9.5 22 11 22C11.5 22 12 20.5 12 19C12 20.5 12.5 22 13 22C14.5 22 15.5 19 16 16C16.5 13 18 11 18 8C18 4 16 2 12 2Z" />
         </svg>
@@ -21,7 +21,7 @@ export const AboutSection: React.FC = () => {
           <div className="lg:col-span-5 relative">
             
             {/* Background Accent Card */}
-            <div className="absolute -inset-4 bg-gradient-to-tr from-[#0891B2]/20 to-amber-500/20 rounded-3xl transform -rotate-3" />
+            <div className="absolute -inset-4 bg-gradient-to-tr from-[#16809F]/20 to-amber-500/20 rounded-3xl transform -rotate-3" />
 
             {/* Photo Container */}
             <div className="relative rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-stone-100">
@@ -66,14 +66,14 @@ export const AboutSection: React.FC = () => {
           <div className="lg:col-span-7 space-y-6 text-stone-800">
             
             {/* Tagline */}
-            <div className="inline-flex items-center gap-2 text-[#0891B2] font-accent font-semibold text-xs sm:text-sm tracking-widest uppercase bg-cyan-50 px-3.5 py-1.5 rounded-full border border-cyan-200">
-              <Sparkles className="w-4 h-4 text-[#0891B2]" />
+            <div className="inline-flex items-center gap-2 text-[#16809F] font-accent font-semibold text-xs sm:text-sm tracking-widest uppercase bg-cyan-50 px-3.5 py-1.5 rounded-full border border-cyan-200">
+              <Sparkles className="w-4 h-4 text-[#16809F]" />
               <span>MEET YOUR DENTIST</span>
             </div>
 
             {/* Doctor Name & Degree */}
             <div>
-              <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0C4A6E] tracking-tight">
+              <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#141B45] tracking-tight">
                 Dr. Yenneti Roja
               </h2>
               <p className="text-lg sm:text-xl font-accent font-semibold text-[#D97706] mt-1">
@@ -87,7 +87,7 @@ export const AboutSection: React.FC = () => {
                 Dr. Roja is a compassionate dental surgeon registered with the Andhra Pradesh Dental Council <span className="font-semibold text-stone-900">(Reg. No. A30469)</span>. She believes that visiting the dentist should feel like visiting a friend — calm, honest, and focused on what you actually need.
               </p>
               <p>
-                Her clinic on Duvvada Railway Station Road, Kurmannapalem is built around one founding idea: <span className="font-semibold text-[#0C4A6E]">world-class dental care that feels warm and personal</span>. From single-visit painless root canals and custom clear aligners to dental implants, Dr. Roja takes time to explain every detail, ensuring you feel completely confident before any treatment begins.
+                Her clinic on Duvvada Railway Station Road, Kurmannapalem is built around one founding idea: <span className="font-semibold text-[#141B45]">world-class dental care that feels warm and personal</span>. From single-visit painless root canals and custom clear aligners to dental implants, Dr. Roja takes time to explain every detail, ensuring you feel completely confident before any treatment begins.
               </p>
             </div>
 
@@ -118,12 +118,12 @@ export const AboutSection: React.FC = () => {
               </div>
 
               <div className="bg-white p-4 rounded-2xl border border-stone-200/80 shadow-xs text-center">
-                <p className="font-serif font-bold text-xl sm:text-2xl text-[#0891B2] mb-1">{CLINIC_INFO.reviewsCount}+</p>
+                <p className="font-serif font-bold text-xl sm:text-2xl text-[#16809F] mb-1">{CLINIC_INFO.reviewsCount}+</p>
                 <p className="text-xs text-stone-500 font-accent uppercase font-medium">5-Star Reviews</p>
               </div>
 
               <div className="bg-white p-4 rounded-2xl border border-stone-200/80 shadow-xs text-center">
-                <p className="font-serif font-bold text-xl sm:text-2xl text-[#0C4A6E] mb-1">9+ Yrs</p>
+                <p className="font-serif font-bold text-xl sm:text-2xl text-[#141B45] mb-1">9+ Yrs</p>
                 <p className="text-xs text-stone-500 font-accent uppercase font-medium">Clinical Excellence</p>
               </div>
 

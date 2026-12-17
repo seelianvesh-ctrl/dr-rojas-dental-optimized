@@ -39,15 +39,15 @@ export const ServicesSection: React.FC = () => {
     encodeURIComponent(`Hi Dr. Roja, I would like to inquire about ${serviceTitle} treatment at your Kurmannapalem clinic.`);
 
   return (
-    <section id="services" className="py-12 sm:py-16 lg:py-20 bg-[#F5F5F4] relative scroll-mt-20">
+    <section id="services" className="py-12 sm:py-16 lg:py-20 bg-[#F5F3EC] relative scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-3 mb-10">
-          <div className="inline-flex items-center gap-2 text-[#0891B2] font-accent font-semibold text-xs sm:text-sm tracking-widest uppercase bg-cyan-100/70 px-4 py-1.5 rounded-full border border-cyan-300/60">
+          <div className="inline-flex items-center gap-2 text-[#16809F] font-accent font-semibold text-xs sm:text-sm tracking-widest uppercase bg-cyan-100/70 px-4 py-1.5 rounded-full border border-cyan-300/60">
             <span>CLINICAL EXCELLENCE</span>
           </div>
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0C4A6E]">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#141B45]">
             Comprehensive Dental Care
           </h2>
           <p className="text-stone-600 text-sm sm:text-base font-sans">
@@ -69,7 +69,7 @@ export const ServicesSection: React.FC = () => {
                 onClick={() => setActiveCategory(tab.id)}
                 className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-accent font-semibold transition-all cursor-pointer ${
                   activeCategory === tab.id
-                    ? 'bg-[#0C4A6E] text-white shadow-md'
+                    ? 'bg-[#141B45] text-white shadow-md'
                     : 'bg-white text-stone-700 hover:bg-stone-200/80 border border-stone-200'
                 }`}
               >
@@ -80,7 +80,7 @@ export const ServicesSection: React.FC = () => {
         </div>
 
         {/* Uniform 3-Column Services Grid - Equal Sizing and Consistent White Spaces */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="service-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredServices.map((service) => {
             return (
               <div
@@ -90,7 +90,7 @@ export const ServicesSection: React.FC = () => {
                 <div className="space-y-3">
                   {/* Icon & Category Pill */}
                   <div className="flex items-center justify-between">
-                    <div className="w-12 h-12 rounded-xl flex items-center justify-center bg-cyan-50 text-[#0891B2] group-hover:bg-[#0891B2] group-hover:text-white transition-all duration-300">
+                    <div className="w-12 h-12 rounded-xl flex items-center justify-center bg-cyan-50 text-[#16809F] group-hover:bg-[#16809F] group-hover:text-white transition-all duration-300">
                       {getIcon(service.iconName)}
                     </div>
                     <span className="text-[10px] font-accent uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-stone-100 text-stone-600 border border-stone-200">
@@ -99,7 +99,7 @@ export const ServicesSection: React.FC = () => {
                   </div>
 
                   {/* Title */}
-                  <h3 className="font-serif text-lg sm:text-xl font-bold text-[#0C4A6E] group-hover:text-[#0891B2] transition-colors">
+                  <h3 className="font-serif text-lg sm:text-xl font-bold text-[#141B45] group-hover:text-[#16809F] transition-colors">
                     {service.title}
                   </h3>
 
@@ -120,7 +120,7 @@ export const ServicesSection: React.FC = () => {
                     href={`https://wa.me/${CLINIC_INFO.whatsappNumber}?text=${whatsappMsg(service.title)}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-accent font-bold text-[#0891B2] hover:text-[#0C4A6E] transition-colors"
+                    className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-accent font-bold text-[#16809F] hover:text-[#141B45] transition-colors"
                   >
                     <span>Inquire on WhatsApp</span>
                     <ArrowRight className="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform" />
@@ -132,7 +132,7 @@ export const ServicesSection: React.FC = () => {
         </div>
 
         {/* Compact Bottom Callout Banner */}
-        <div className="mt-10 bg-gradient-to-r from-[#0C4A6E] to-[#0891B2] rounded-2xl p-6 sm:p-8 text-white shadow-lg flex flex-col md:flex-row items-center justify-between gap-6 border border-cyan-500/30">
+        <div className="mt-10 bg-gradient-to-r from-[#141B45] to-[#16809F] rounded-2xl p-6 sm:p-8 text-white shadow-lg flex flex-col md:flex-row items-center justify-between gap-6 border border-cyan-500/30">
           <div className="space-y-1.5 text-center md:text-left">
             <h3 className="font-serif text-xl sm:text-2xl font-bold text-amber-300">
               Not sure which treatment you need?
