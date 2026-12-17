@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Star, ShieldCheck, Phone, MessageCircle, Sparkles, MapPin, AlertCircle } from 'lucide-react';
+import drRojaImg from '../assets/dr-roja.webp';
 import { CLINIC_INFO } from '../data/clinicData';
 import { trackWhatsAppClick, trackCallClick } from '../lib/analytics';
 
@@ -51,7 +52,7 @@ export const Hero: React.FC = () => {
   const whatsappMsg = encodeURIComponent("Hi, I want to book an appointment with Dr. Roja");
 
   return (
-    <section className="relative bg-[#0C4A6E] text-white overflow-hidden hero-mesh bg-noise pt-6 pb-14 lg:pt-10 lg:pb-20">
+    <section className="revamp-hero relative bg-[#141B45] text-white overflow-hidden hero-mesh bg-noise pt-6 pb-14 lg:pt-10 lg:pb-20">
       {/* Decorative SVG Ambient Orbs */}
       <div className="absolute top-10 left-10 w-72 h-72 bg-cyan-500/15 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-10 right-10 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none" />
@@ -148,10 +149,10 @@ export const Hero: React.FC = () => {
             <div className="absolute -inset-4 rounded-3xl bg-gradient-to-tr from-amber-500/30 to-cyan-500/30 blur-lg transform rotate-2 pointer-events-none" />
 
             {/* Main Image Box */}
-            <div className="relative rounded-3xl overflow-hidden border-2 border-cyan-400/30 shadow-2xl transform -rotate-1 hover:rotate-0 transition-transform duration-500 bg-[#0C4A6E]">
+            <div className="relative rounded-3xl overflow-hidden border-2 border-cyan-400/30 shadow-2xl transform -rotate-1 hover:rotate-0 transition-transform duration-500 bg-[#141B45]">
               <img
-                src="/clinic-interior.webp"
-                alt="Modern dental operatory with rose-pink dental chair"
+                src={drRojaImg}
+                alt="Dr. Yenneti Roja BDS - Lead Dental Surgeon in Kurmannapalem Visakhapatnam"
                 width={1000}
                 height={1500}
                 fetchPriority="high"
@@ -160,13 +161,13 @@ export const Hero: React.FC = () => {
               />
               
               {/* Image Gradient Dark Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0C4A6E] via-transparent to-transparent opacity-80" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#141B45] via-transparent to-transparent opacity-80" />
 
               {/* Doctor Details Overlay Banner inside Image */}
               <div className="absolute bottom-4 left-4 right-4 p-4 rounded-2xl glass-card text-stone-900 border border-white/60 shadow-lg">
                 <div className="flex items-center justify-between gap-3">
                   <div>
-                    <h3 className="font-serif font-bold text-lg text-[#0C4A6E]">Dr. Yenneti Roja</h3>
+                    <h3 className="font-serif font-bold text-lg text-[#141B45]">Dr. Yenneti Roja</h3>
                     <p className="text-xs text-stone-600 font-accent">BDS • AP Dental Council Reg. A30469</p>
                     <p className="text-xs text-emerald-700 font-medium font-accent mt-0.5">Telugu, English & Hindi</p>
                   </div>
@@ -216,7 +217,7 @@ export const Hero: React.FC = () => {
       {/* Bottom Curved SVG Transition */}
       <div className="absolute bottom-0 left-0 right-0 overflow-hidden leading-none z-10 pointer-events-none">
         <svg 
-          className="relative block w-full h-12 sm:h-16 lg:h-20 text-[#FAFAF9]" 
+          className="relative block w-full h-12 sm:h-16 lg:h-20 text-[#F5F3EC]"
           viewBox="0 0 1200 120" 
           preserveAspectRatio="none"
           fill="currentColor"

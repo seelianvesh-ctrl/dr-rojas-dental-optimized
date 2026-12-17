@@ -59,7 +59,7 @@ export const FloatingActions: React.FC = () => {
       <div className="sm:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-stone-200 shadow-2xl z-40 p-2.5 px-4 flex items-center justify-between gap-3">
         <a
           href={`tel:${CLINIC_INFO.phone1Raw}`}
-          className="flex-1 flex items-center justify-center gap-2 bg-stone-100 hover:bg-stone-200 text-[#0C4A6E] font-accent font-bold text-xs py-3 rounded-xl border border-stone-300"
+          className="flex-1 flex items-center justify-center gap-2 bg-stone-100 hover:bg-stone-200 text-[#141B45] font-accent font-bold text-xs py-3 rounded-xl border border-stone-300"
           onClick={() => trackCallClick('mobile-bar')}
         >
           <Phone className="w-4 h-4 text-amber-600" />

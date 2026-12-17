@@ -44,16 +44,16 @@ export const FaqSection: React.FC = () => {
   const whatsappMsg = encodeURIComponent("Hi, I want to book an appointment with Dr. Roja");
 
   return (
-    <section id="faq" className="py-12 sm:py-16 lg:py-20 bg-[#FAFAF9] relative scroll-mt-20">
+    <section id="faq" className="py-12 sm:py-16 lg:py-20 bg-[#F5F3EC] relative scroll-mt-20">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-10">
-          <div className="inline-flex items-center gap-2 text-[#0891B2] font-accent font-semibold text-xs sm:text-sm tracking-widest uppercase bg-cyan-50 px-4 py-1.5 rounded-full border border-cyan-200">
-            <HelpCircle className="w-4 h-4 text-[#0891B2]" />
+          <div className="inline-flex items-center gap-2 text-[#16809F] font-accent font-semibold text-xs sm:text-sm tracking-widest uppercase bg-cyan-50 px-4 py-1.5 rounded-full border border-cyan-200">
+            <HelpCircle className="w-4 h-4 text-[#16809F]" />
             <span>FREQUENTLY ASKED QUESTIONS</span>
           </div>
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0C4A6E]">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#141B45]">
             Everything You Need to Know
           </h2>
           <p className="text-stone-600 text-base sm:text-lg font-sans">
@@ -76,12 +76,12 @@ export const FaqSection: React.FC = () => {
               >
                 <button
                   onClick={() => toggleFaq(index)}
-                  className="w-full p-6 text-left flex items-center justify-between gap-4 font-serif text-lg sm:text-xl font-bold text-[#0C4A6E] focus:outline-none"
+                  className="w-full p-6 text-left flex items-center justify-between gap-4 font-serif text-lg sm:text-xl font-bold text-[#141B45] focus:outline-none"
                   aria-expanded={isOpen}
                 >
                   <span>{faq.question}</span>
                   <div className={`p-2 rounded-xl transition-transform duration-300 shrink-0 ${
-                    isOpen ? 'bg-cyan-100 text-[#0891B2] rotate-180' : 'bg-stone-100 text-stone-500'
+                    isOpen ? 'bg-cyan-100 text-[#16809F] rotate-180' : 'bg-stone-100 text-stone-500'
                   }`}>
                     <ChevronDown className="w-5 h-5" />
                   </div>
@@ -100,7 +100,7 @@ export const FaqSection: React.FC = () => {
         {/* Still have questions CTA */}
         <div className="mt-12 bg-white rounded-3xl p-6 sm:p-8 border border-stone-200 shadow-md flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
           <div>
-            <h4 className="font-serif font-bold text-xl text-[#0C4A6E]">Have a specific dental question or toothache?</h4>
+            <h4 className="font-serif font-bold text-xl text-[#141B45]">Have a specific dental question or toothache?</h4>
             <p className="text-stone-600 text-sm font-sans mt-1">
               Message Dr. Roja directly on WhatsApp for guidance.
             </p>

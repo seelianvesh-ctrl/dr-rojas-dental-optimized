@@ -18,7 +18,7 @@ export const WhyChooseUs: React.FC = () => {
       description: "We utilize gentle computer-assisted anesthesia techniques, rotary apex locators for single-sitting RCTs, and digital intraoral screening for anxiety-free procedures.",
       icon: ShieldAlert,
       badge: "Painless RCT Specialist",
-      accentBg: "bg-cyan-500/10 text-[#0891B2] border-cyan-200"
+      accentBg: "bg-cyan-500/10 text-[#16809F] border-cyan-200"
     },
     {
       number: "03",
@@ -55,7 +55,7 @@ export const WhyChooseUs: React.FC = () => {
   ];
 
   return (
-    <section id="why-us" className="py-12 sm:py-16 lg:py-20 bg-[#FAFAF9] relative overflow-hidden scroll-mt-20">
+    <section id="why-us" className="py-12 sm:py-16 lg:py-20 bg-[#F5F3EC] relative overflow-hidden scroll-mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -63,7 +63,7 @@ export const WhyChooseUs: React.FC = () => {
           <div className="inline-flex items-center gap-2 text-[#D97706] font-accent font-semibold text-xs sm:text-sm tracking-widest uppercase bg-amber-50 px-4 py-1.5 rounded-full border border-amber-200">
             <span>THE DR. ROJA DIFFERENCE</span>
           </div>
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0C4A6E]">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#141B45]">
             Why Kurmannapalem & Gajuwaka Trust Dr. Roja
           </h2>
           <p className="text-stone-600 text-base sm:text-lg font-sans">
@@ -72,7 +72,7 @@ export const WhyChooseUs: React.FC = () => {
         </div>
 
         {/* Artistic Numbered Cards Layout */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="why-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {differentiators.map((diff) => {
             const IconComp = diff.icon;
             return (
@@ -97,7 +97,7 @@ export const WhyChooseUs: React.FC = () => {
                   </div>
 
                   {/* Title */}
-                  <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#0C4A6E]">
+                  <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#141B45]">
                     {diff.title}
                   </h3>
 

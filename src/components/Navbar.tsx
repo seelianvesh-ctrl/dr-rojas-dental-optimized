@@ -45,7 +45,7 @@ export const Navbar: React.FC = () => {
   return (
     <header className="sticky top-0 z-50 w-full transition-all duration-300">
       {/* Top Banner Bar */}
-      <div className="bg-[#0C4A6E] text-white text-xs font-accent py-2 px-4 border-b border-cyan-800/40">
+      <div className="bg-[#141B45] text-white text-xs font-accent py-2 px-4 border-b border-cyan-800/40">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
           <div className="flex items-center gap-3 flex-wrap justify-center">
             <span className="inline-flex items-center gap-1.5 bg-amber-500/20 text-amber-300 px-2.5 py-0.5 rounded-full font-semibold border border-amber-400/30">
@@ -82,8 +82,8 @@ export const Navbar: React.FC = () => {
       <nav 
         className={`transition-all duration-300 ${
           isScrolled 
-            ? 'bg-[#FAFAF9]/95 backdrop-blur-md shadow-md py-2.5 border-b border-stone-200' 
-            : 'bg-[#0C4A6E]/95 backdrop-blur-sm py-3 border-b border-cyan-900/50 text-white'
+            ? 'bg-[#F5F3EC]/95 backdrop-blur-md shadow-md py-2.5 border-b border-stone-200'
+            : 'bg-[#141B45]/95 backdrop-blur-sm py-3 border-b border-cyan-900/50 text-white'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
@@ -108,7 +108,7 @@ export const Navbar: React.FC = () => {
               />
               <div 
                 className={`logo-fallback hidden p-2.5 rounded-2xl transition-transform duration-300 group-hover:scale-105 ${
-                  isScrolled ? 'bg-[#0C4A6E] text-white shadow-sm' : 'bg-gradient-to-br from-amber-400 to-amber-600 text-stone-900 shadow-md'
+                  isScrolled ? 'bg-[#141B45] text-white shadow-sm' : 'bg-gradient-to-br from-amber-400 to-amber-600 text-stone-900 shadow-md'
                 }`}
               >
                 <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -119,7 +119,7 @@ export const Navbar: React.FC = () => {
 
             <div>
               <span className={`block font-serif text-xl sm:text-2xl font-bold tracking-tight leading-none ${
-                isScrolled ? 'text-[#0C4A6E]' : 'text-white'
+                isScrolled ? 'text-[#141B45]' : 'text-white'
               }`}>
                 Dr. Roja's <span className={isScrolled ? 'text-amber-600' : 'text-amber-300'}>Dental Clinic</span>
               </span>
@@ -190,7 +190,7 @@ export const Navbar: React.FC = () => {
 
       {/* Mobile Dropdown Menu */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-[#0C4A6E] text-white border-b border-cyan-800 px-6 py-6 space-y-4 shadow-2xl animate-fadeIn">
+        <div className="lg:hidden bg-[#141B45] text-white border-b border-cyan-800 px-6 py-6 space-y-4 shadow-2xl animate-fadeIn">
           <div className="flex flex-col space-y-3">
             {navLinks.map((link) => (
               <a

@@ -92,3 +92,60 @@
   -webkit-backdrop-filter: blur(12px);
 }
 
+
+/* Editorial pastel-and-ink refresh. Existing content and anchors remain intact. */
+@theme {
+  --color-cream: #F5F3EC;
+  --color-ink: #141B45;
+  --color-lime: #EDF2A2;
+  --color-lilac: #A7B0E4;
+  --color-pink: #EBB6E4;
+  --color-mint: #72D5A6;
+  --color-coral: #F6816B;
+}
+@layer utilities {
+  .font-serif, .serif { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; }
+  .font-sans, .font-accent { font-family: 'Inter Tight', system-ui, sans-serif; }
+}
+html { scroll-behavior: smooth; }
+body { background: #F5F3EC; color: #141B45; }
+main section { scroll-margin-top: 100px; }
+main section h2 { font-weight: 400 !important; letter-spacing: -.035em; line-height: 1.05; }
+@media (min-width: 1024px) { main section h2 { font-size: clamp(3rem, 5vw, 5.2rem) !important; } main section:not(.revamp-hero) { padding-top: 7rem; padding-bottom: 7rem; } }
+main section h3 { letter-spacing: -.015em; }
+.hero-mesh { background: #141B45; }
+.bg-noise { background-image: none; }
+.revamp-hero { background: #F5F3EC; color: #141B45; padding-top: 5rem; padding-bottom: 7rem; }
+.revamp-hero > .absolute { display: none; }
+.revamp-hero h1 { color: #141B45; font-size: clamp(3.6rem, 7.2vw, 7.5rem); line-height: .95; font-weight: 400; }
+.revamp-hero h1 span { color: #16809F; background: none; -webkit-text-fill-color: #16809F; }
+.revamp-hero p.text-stone-200, .revamp-hero .text-cyan-100\/90 { color: #39405e; }
+.revamp-hero .text-amber-300, .revamp-hero .text-amber-300\/90 { color: #85524e; }
+.revamp-hero .border-t { border-color: #141b4530; }
+.revamp-hero a[href^="tel:"] { color: #141B45; border-color: #141b4540; background: transparent; }
+.revamp-hero a[href^="https://wa.me"] { background: #141B45; border-radius: 999px; box-shadow: none; }
+.revamp-hero .lg\:col-span-5 > .relative { border-radius: 50% 50% 12px 12px; border: 0; background: #EDF2A2; box-shadow: none; transform: none; }
+.revamp-hero .lg\:col-span-5 > .relative img { object-position: top; height: 580px; mix-blend-mode: multiply; }
+.revamp-hero .lg\:col-span-5 > .absolute:first-child { background: #EDF2A2; filter: none; border-radius: 50% 50% 16px 16px; transform: none; }
+.revamp-hero .glass-card { background: #fff; backdrop-filter: none; }
+.revamp-hero .lg\:col-span-5 > .absolute:not(:first-child) { animation: editorial-bob 5s ease-in-out infinite; }
+@keyframes editorial-bob { 50% { transform: translateY(-9px); } }
+.service-grid > div, .why-grid > div { border: 0; box-shadow: none; border-radius: 1.5rem; padding: 2rem; min-height: 240px; transition: transform .3s ease, box-shadow .3s ease; }
+.service-grid > div:nth-child(6n+1), .why-grid > div:nth-child(6n+1) { background: #EBB6E4; }
+.service-grid > div:nth-child(6n+2), .why-grid > div:nth-child(6n+2) { background: #D6D8F5; }
+.service-grid > div:nth-child(6n+3), .why-grid > div:nth-child(6n+3) { background: #BCEAD2; }
+.service-grid > div:nth-child(6n+4), .why-grid > div:nth-child(6n+4) { background: #F7C6BB; }
+.service-grid > div:nth-child(6n+5), .why-grid > div:nth-child(6n+5) { background: #EDF2A2; }
+.service-grid > div:nth-child(6n), .why-grid > div:nth-child(6n) { background: #C7DBEC; }
+.service-grid > div:hover, .why-grid > div:hover { transform: translateY(-7px); box-shadow: 0 14px 30px #141b4514; }
+#about { background: white; }
+#about img { border-radius: 48% 48% 0 0; }
+#why-us { background: #16809F; }
+#why-us > div > div:first-child h2, #why-us > div > div:first-child p { color: white; }
+#faq { background: white; }
+#booking { background: #141B45; }
+footer { background: #141B45 !important; }
+footer .font-serif { color: #EBB6E4; }
+.animate-marquee { animation-duration: 45s; }
+@media (max-width: 639px) { .revamp-hero { padding-top: 3rem; } .revamp-hero .lg\:col-span-5 > .relative img { height: 430px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; } }
