@@ -190,7 +190,6 @@ footer .font-serif { color: #EBB6E4; }
 .treatment-art img { width: 100%; height: 100%; object-fit: cover; transition: transform .75s cubic-bezier(.16,1,.3,1); animation: treatment-drift 7s ease-in-out infinite alternate; }
 .treatment-card:nth-child(3n+2) .treatment-art img { animation-delay: -2s; }
 .treatment-card:nth-child(3n) .treatment-art img { animation-delay: -4s; }
-.treatment-card:hover .treatment-art img, .treatment-card:focus-within .treatment-art img { animation-play-state: paused; transform: scale(1.1) rotate(2deg); }
 .treatment-number { position: absolute; top: 1rem; left: 1rem; padding: .45rem .7rem; border-radius: 999px; background: #fffce8dc; color: #141b45; font-size: .66rem; letter-spacing: .12em; font-weight: 700; }
 .treatment-sparkle { position: absolute; right: 1rem; bottom: .7rem; color: #fff; text-shadow: 0 1px 5px #141b4533; font-size: 2.5rem; animation: sparkle-spin 10s linear infinite; }
 .treatment-body { padding: 1.5rem; }
@@ -235,50 +234,31 @@ footer .font-serif { color: #EBB6E4; }
 .treatment-art--pediatric { background: #99bfa9; }
 .treatment-art--bonding { background: #fecbb5; }
 .treatment-art--checkups { background: #e8edb2; }
-.treatment-art img, .treatment-card:hover .treatment-art img, .treatment-card:focus-within .treatment-art img {
-  object-fit: contain; transform: none; animation: none;
-}
-.treatment-motion { position: absolute; right: 1rem; bottom: 1rem; width: clamp(86px, 9vw, 120px); aspect-ratio: 1; border: 1px solid #ffffffd9; border-radius: 50%; background: #fffffff0; box-shadow: 0 8px 30px #141b4529; pointer-events: none; }
-.treatment-motion svg { width: 100%; height: 100%; overflow: visible; }
-.treatment-motion svg * { animation-play-state: paused !important; }
-.treatment-motion.motion-visible svg * { animation-play-state: running !important; }
-.motion-tooth, .motion-crown { fill: #fff; stroke: #16809f; stroke-width: 2; stroke-linejoin: round; }
-.motion-glass { fill: #d8f4f6; fill-opacity: .82; stroke: #16809f; stroke-width: 2; }
-.motion-metal { fill: #a9c1c8; stroke: #16809f; stroke-width: 2; }
-.motion-line, .motion-base, .motion-tool, .motion-arrow, .motion-arrow-up { stroke: #16809f; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
-.motion-base { stroke: #e59fac; stroke-width: 7; }
-.motion-tool { stroke: #416b79; stroke-width: 5; }
-.motion-arrow, .motion-arrow-up { stroke: #e67b69; }
-.motion-canal { stroke: #e17e7b; stroke-width: 3; stroke-linecap: round; }
-.motion-filling { fill: #7dc6cf; stroke: #16809f; stroke-width: 2; transform-origin: 50px 34px; animation: filling-pulse 2s ease-in-out infinite; }
-.motion-veneer { fill: #c7eef1; stroke: #16809f; stroke-width: 2; transform-origin: 50px 50px; animation: veneer-fit 3s ease-in-out infinite; }
-.motion-shine { fill: #f2b53a; transform-box: fill-box; transform-origin: center; animation: shine-pulse 1.6s ease-in-out infinite; }
-.shine-two { animation-delay: -.8s; }
-.motion-aligner { animation: aligner-fit 2.8s ease-in-out infinite; }
-.motion-arrow { animation: arrow-down 2.8s ease-in-out infinite; }
-.motion-arrow-up { animation: arrow-up 2.8s ease-in-out infinite; }
-.motion-implant { transform-origin: 50px 61px; animation: implant-place 3s ease-in-out infinite; }
-.motion-crown { animation: crown-place 3s ease-in-out infinite; }
-.motion-drill { animation: drill-treat 2s ease-in-out infinite; }
-.motion-bridge { animation: bridge-fit 3s ease-in-out infinite; }
-.motion-scaler { transform-origin: 80px 15px; animation: tool-sweep 1.4s ease-in-out infinite alternate; }
-.motion-extract { animation: lift-tooth 2.8s ease-in-out infinite; }
-.motion-mirror { transform-origin: 73px 60px; animation: mirror-scan 2s ease-in-out infinite alternate; }
-@keyframes aligner-fit { 0%, 100% { transform: translateY(-8px); } 50% { transform: translateY(8px); } }
-@keyframes arrow-down { 0%, 100% { transform: translateY(-5px); opacity: .45; } 50% { transform: translateY(5px); opacity: 1; } }
-@keyframes arrow-up { 0%, 100% { transform: translateY(4px); opacity: .5; } 50% { transform: translateY(-5px); opacity: 1; } }
-@keyframes implant-place { 0%, 100% { transform: translateY(7px) rotate(-8deg); } 50% { transform: translateY(0) rotate(8deg); } }
-@keyframes crown-place { 0%, 100% { transform: translateY(-7px); } 50% { transform: translateY(1px); } }
-@keyframes drill-treat { 0%, 100% { transform: translateY(-5px); } 50% { transform: translateY(14px); } }
-@keyframes bridge-fit { 0%, 100% { transform: translateY(-9px); } 50% { transform: translateY(4px); } }
-@keyframes tool-sweep { from { transform: rotate(-12deg) translateX(-7px); } to { transform: rotate(15deg) translateX(5px); } }
-@keyframes lift-tooth { 0%, 100% { transform: translateY(5px); } 50% { transform: translateY(-10px); } }
-@keyframes mirror-scan { from { transform: translate(-12px, -6px) rotate(-10deg); } to { transform: translate(4px, 5px) rotate(10deg); } }
-@keyframes filling-pulse { 0%, 100% { transform: scale(.5); opacity: .5; } 50% { transform: scale(1.25); opacity: 1; } }
-@keyframes veneer-fit { 0%, 100% { transform: translate(13px, -7px); opacity: .6; } 50% { transform: translate(0); opacity: 1; } }
-@keyframes shine-pulse { 0%, 100% { transform: scale(.4) rotate(-20deg); opacity: .4; } 50% { transform: scale(1.25) rotate(20deg); opacity: 1; } }
-@media (max-width: 639px) { .treatment-art { height: 290px; } .treatment-motion { width: 105px; } }
-@media (prefers-reduced-motion: reduce) { .treatment-motion.motion-visible svg * { animation: none !important; } }
+.treatment-art img { object-fit: contain; transform: none; animation: none; }
 /* A blurred extension of each image fills the extra space without cropping it. */
 .treatment-art::before { content: ''; position: absolute; inset: -25px; background-image: var(--treatment-background); background-position: center; background-size: cover; filter: blur(22px); }
 .treatment-art img { position: relative; -webkit-mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent); }
+/* Animate actual parts of each illustration, with a static image for reduced motion. */
+.treatment-art .treatment-picture { position: absolute; inset: 0; overflow: hidden; }
+.treatment-art .treatment-picture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; mask-image: none; -webkit-mask-image: none; }
+.treatment-art .treatment-picture-subject { animation: treatment-part-float 3s ease-in-out infinite; animation-play-state: paused; will-change: transform; }
+.treatment-art .treatment-picture.is-visible .treatment-picture-subject { animation-play-state: running; }
+.treatment-picture--clear-aligners .treatment-picture-subject { animation-name: aligner-approach; animation-duration: 3.4s; }
+.treatment-picture--dentures-bridges .treatment-picture-subject { animation-name: bridge-approach; animation-duration: 3.4s; }
+.treatment-picture--extraction .treatment-picture-subject { animation-name: tooth-lift; animation-duration: 3.4s; }
+.treatment-picture--bonding .treatment-picture-subject { animation-name: veneer-approach; animation-duration: 3.2s; }
+.treatment-picture--rct .treatment-picture-subject { animation-name: instrument-move; animation-duration: 2.4s; }
+.treatment-picture--scaling .treatment-picture-subject, .treatment-picture--fillings .treatment-picture-subject { animation-name: tool-move; animation-duration: 2.7s; }
+.treatment-picture--pediatric .treatment-picture-subject { animation-name: star-wave; animation-duration: 2.6s; }
+@keyframes treatment-part-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+@keyframes aligner-approach { 0%, 100% { transform: translateY(-7%); } 50% { transform: translateY(5%); } }
+@keyframes bridge-approach { 0%, 100% { transform: translateY(-6%); } 50% { transform: translateY(6%); } }
+@keyframes tooth-lift { 0%, 100% { transform: translateY(5%); } 50% { transform: translateY(-7%); } }
+@keyframes veneer-approach { 0%, 100% { transform: translateX(3%); } 50% { transform: translateX(-4%); } }
+@keyframes instrument-move { 0%, 100% { transform: translate(0, -4%); } 50% { transform: translate(-3%, 4%); } }
+@keyframes tool-move { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-1.5%, 1%); } }
+@keyframes star-wave { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(1%, -2%); } }
+@media (prefers-reduced-motion: reduce) {
+  .treatment-art .treatment-picture-base, .treatment-art .treatment-picture-subject { display: none; }
+  .treatment-art .treatment-picture-fallback { display: block; }
+}
