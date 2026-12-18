@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { ArrowRight, MessageCircle, Plus } from 'lucide-react';
 import { SERVICES, CLINIC_INFO } from '../data/clinicData';
 import { trackWhatsAppClick } from '../lib/analytics';
-import { TreatmentMotion } from './TreatmentMotion';
+import { TreatmentPicture } from './TreatmentPicture';
 
 const categories = [
   { id: 'all', label: 'All Treatments' },
@@ -34,9 +34,8 @@ export const ServicesSection: React.FC = () => {
           {SERVICES.map((service, index) => (
             <article key={service.id} className="treatment-card" hidden={activeCategory !== 'all' && service.category !== activeCategory}>
               <div className={`treatment-art treatment-art--${service.id}`} style={{ '--treatment-background': `url(/treatments/${service.id}.${service.id === 'checkups' ? 'svg' : 'webp'})` } as React.CSSProperties} aria-hidden="true">
-                <img src={`/treatments/${service.id}.${service.id === 'checkups' ? 'svg' : 'webp'}`} alt="" loading="lazy" decoding="async" />
+                <TreatmentPicture serviceId={service.id} />
                 <span className="treatment-number">{String(index + 1).padStart(2, '0')} / 11</span>
-                <TreatmentMotion serviceId={service.id} />
               </div>
               <div className="treatment-body">
                 <span className="treatment-category">{service.category}</span>
