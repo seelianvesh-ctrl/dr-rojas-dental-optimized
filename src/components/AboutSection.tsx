@@ -17,8 +17,8 @@ export const AboutSection: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           
-          {/* Left Column - Dr. Roja Portrait Image with Overlapping Border Frame */}
-          <div className="lg:col-span-5 relative">
+          {/* Portrait and registration details, kept in separate layout rows. */}
+          <div className="lg:col-span-5 relative w-full max-w-[480px] mx-auto">
             
             {/* Background Accent Card */}
             <div className="absolute -inset-4 bg-gradient-to-tr from-[#16809F]/20 to-amber-500/20 rounded-3xl transform -rotate-3" />
@@ -32,11 +32,11 @@ export const AboutSection: React.FC = () => {
                 height={1500}
                 loading="lazy"
                 decoding="async"
-                className="w-full h-[450px] sm:h-[520px] object-cover object-top hover:scale-105 transition-transform duration-700"
+                className="block w-full h-auto aspect-[2/3] object-cover object-top"
               />
               
-              {/* Registration Pill Overlay */}
-              <div className="absolute bottom-4 left-4 right-4 bg-stone-900/90 backdrop-blur-md text-white p-4 rounded-2xl border border-white/20">
+              {/* Registration information sits below the photo, not over the portrait. */}
+              <div className="bg-[#141B45] text-white p-4 sm:p-5">
                 <div className="flex items-center gap-3">
                   <div className="p-2.5 bg-amber-500 rounded-xl text-stone-900">
                     <Award className="w-5 h-5" />
