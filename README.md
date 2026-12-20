@@ -12,7 +12,7 @@ Built with **React 19 + TypeScript + Vite + Tailwind CSS + Lucide Icons**, optim
 * **Phone Number Consistency:** Aligned primary contact number to **`+91 82474 91265`** across all code, CTA buttons, and schema markup (matching Google Maps). Secondary phone line retained as `+91 92474 91253`.
 * **Social Proof Accuracy:** Updated all reviews and star ratings to **25+ verified 5-star Google reviews** (upgraded from outdated count of 18).
 * **Exact Geo-Coordinates:** Fixed JSON-LD schema coordinates to **`17.6974° N, 83.1557° E`** (Kurmannapalem / Duvvada Station Road), replacing incorrect central Vizag coordinates.
-* **Accurate Landmark & Directions:** Updated address cues to highlight **Duvvada Railway Station Road, Appikonda R.H. Colony (Near Kurmannapalem Junction & opposite HP Petrol Bunk)**.
+* **Accurate Landmark & Directions:** Updated address cues to highlight **Duvvada Railway Station Road, Near Brook's Church**.
 
 ### 2. Hyper-Local Resonance (Kurmannapalem / Vizag Suburbs)
 * **Bilingual Telugu Cultural Integration:** Added warm Telugu welcoming typography (*"మీ కుటుంబ దంత సంరక్షణ"*) leveraging the pre-imported `Noto Sans Telugu` font.
