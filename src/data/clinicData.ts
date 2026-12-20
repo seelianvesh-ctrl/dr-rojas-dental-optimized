@@ -9,7 +9,7 @@ export const CLINIC_INFO = {
   rating: 5.0,
   reviewsCount: 25,
   address: "Door no : 30, 95-58, Appikonda R.H Colony, Kurmannapalem, Gajuwaka, Andhra Pradesh 530046",
-  landmark: "Duvvada Railway Station Road, Near Kurmannapalem Junction (Opposite HP Petrol Bunk)",
+  landmark: "Duvvada Railway Station Road, Near Brook's Church",
   // Single source of truth for the primary contact number.
   // (Previously duplicated as `phone`/`phoneRaw`, which had drifted out of sync.)
   phone1: "+91 82474 91265",

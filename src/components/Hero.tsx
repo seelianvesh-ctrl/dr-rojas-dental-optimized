@@ -136,7 +136,7 @@ export const Hero: React.FC = () => {
               </div>
               <div className="flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-cyan-400" />
-                <span>Duvvada Station Rd (Opp. HP Bunk)</span>
+                <span>Duvvada Station Rd (Near Brook's Church)</span>
               </div>
             </div>
 
